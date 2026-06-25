@@ -77,8 +77,10 @@ body{
 }
 
 .corpo .imagens{
-    display: flex;
-    justify-content: center;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1vw;
+    justify-items: center;
 }
 
 .corpo .imagem{
@@ -157,4 +159,335 @@ footer p{
     border: solid #464726 0.35vw;
     width: fit-content;
     height: 40vw;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.8);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal img {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 20px;
+    border: solid #dcdba1 4px;
+}
+
+.fechar {
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    font-size: 50px;
+    color: white;
+    cursor: pointer;
+}
+
+
+.corpo h1{
+    text-align: center;
+    margin-top: 1vw;
+    margin-bottom: 2vw;
+}
+
+.corpo h2{
+    text-align: center;
+    font-size: 2.5vw;
+    margin-top: 3vw;
+    margin-bottom: 0.5vw;
+    color: #464726;
+}
+
+.corpo > p{
+    text-align: center;
+    font-size: 2vw;
+    margin-left: 10vw;
+    margin-right: 10vw;
+    margin-bottom: 2vw;
+}
+
+.corpo > img{
+    display: block;
+    margin: auto;
+    margin-bottom: 2vw;
+
+    height: 40vw;
+
+    border-radius: 20px;
+    border: solid #464726 0.35vw;
+
+    transition: transform 0.3s ease;
+}
+
+.corpo > img:hover{
+    transform: scale(1.03);
+}
+
+.corpo h2 + p{
+    text-align: center;
+    font-size: 1.8vw;
+    margin-left: 15vw;
+    margin-right: 15vw;
+    margin-bottom: 1.5vw;
+}
+
+.corpo p:first-of-type{
+    font-size: 2.2vw;
+    margin-bottom: 3vw;
+}
+
+/* PAGINA INICIO */
+
+.corpo{
+    text-align: center;
+    min-height: 60vh;
+}
+
+.corpo button{
+    margin-top: 5vw;
+    padding: 1vw 2vw;
+
+    background-color: #72743e;
+    color: #dcdba1;
+
+    font-family: "Cormorant Garamond", serif;
+    font-size: 2vw;
+
+    border-radius: 15px;
+    border: solid #464726 0.2vw;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.corpo button:hover{
+    transform: scale(1.05);
+}
+
+#a, #b{
+    margin-top: 2vw;
+}
+
+#a p,
+#b p{
+    font-size: 2.3vw;
+    margin-left: 15vw;
+    margin-right: 15vw;
+    margin-bottom: 1.5vw;
+}
+
+#b a{
+    display: inline-block;
+
+    margin-top: 1vw;
+    margin-bottom: 3vw;
+
+    padding: 1vw 2vw;
+
+    background-color: #72743e;
+    color: #dcdba1;
+
+    text-decoration: none;
+    font-size: 2vw;
+
+    border-radius: 15px;
+
+    transition: 0.3s;
+}
+
+#b a:hover{
+    transform: scale(1.05);
+}
+
+   @media (max-width: 768px) {
+    
+    body {
+        font-size: 16px;
+    }
+    
+    .corpo {
+        min-height: auto;
+        padding-bottom: 5vw;
+    }
+
+    .top-header {
+        font-size: 3vw;
+        padding: 3vw 2vw;
+        flex-direction: row;
+        flex-wrap: nowrap;
+    }
+
+    .top-header h1 {
+        font-size: 4.5vw;
+        margin: 0 2vw;
+        text-align: center;
+    }
+
+    .top-header img {
+        height: 8vw;
+    }
+
+    .down-header {
+        height: auto;
+        padding: 2vw 0;
+    }
+
+    .down-header ul {
+        justify-content: center;
+        align-items: center;
+        gap: 4vw;
+    }
+
+    #primeiro {
+        margin-left: 0;
+    }
+
+    .down-header li {
+        margin-top: 0;
+        margin-left: 0;
+    }
+
+    .down-header a {
+        font-size: 5vw;
+    }
+
+    .down-header a:hover {
+        font-size: 5vw;
+    }
+
+    #h1sigma {
+        font-size: 7vw;
+        margin-top: 5vw;
+        margin-bottom: 5vw;
+    }
+
+    .corpo .imagens {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 4vw;
+        padding: 0 4vw;
+    }
+
+    .corpo .imagem {
+        margin-left: 0;
+    }
+
+    .corpo .imagem img {
+        height: 55vw;
+        width: 40vw;
+    }
+
+    .corpo .imagem img:hover {
+        transform: none;
+        border-radius: 20px;
+    }
+
+    .imagem {
+        border-width: 0.6vw;
+    }
+
+    .overlay {
+        font-size: 3.5vw;
+        padding: 1.5vw;
+    }
+
+    .corpo .imagens .texto p:hover {
+        font-size: 3.5vw;
+    }
+
+    .corpo button {
+        margin-top: 10vw;
+        padding: 3vw 6vw;
+        font-size: 5vw;
+        border-radius: 10px;
+    }
+
+    #a p, #b p {
+        font-size: 5vw;
+        margin-left: 5vw;
+        margin-right: 5vw;
+        margin-bottom: 4vw;
+    }
+
+    #b a {
+        margin-top: 2vw;
+        margin-bottom: 8vw;
+        padding: 3vw 6vw;
+        font-size: 5vw;
+        border-radius: 10px;
+    }
+
+    .corpo h1 {
+        font-size: 7vw;
+        margin-top: 5vw;
+        margin-bottom: 5vw;
+    }
+
+    .corpo h2 {
+        font-size: 6vw;
+        margin-top: 8vw;
+        margin-bottom: 2vw;
+    }
+
+    .corpo > p {
+        font-size: 4.5vw;
+        margin-left: 6vw;
+        margin-right: 6vw;
+        margin-bottom: 5vw;
+    }
+
+    .corpo h2 + p {
+        font-size: 4.5vw;
+        margin-left: 6vw;
+        margin-right: 6vw;
+        margin-bottom: 4vw;
+    }
+
+    .corpo p:first-of-type {
+        font-size: 5vw;
+        margin-bottom: 6vw;
+    }
+
+    .corpo > img {
+        height: auto;
+        width: 75vw;
+        border-width: 0.8vw;
+    }
+
+    .corpo > img:hover {
+        transform: none;
+    }
+
+    .textofofo p {
+        font-size: 4.5vw;
+        padding: 0 6vw;
+    }
+
+    .textofofo img {
+        height: auto;
+        width: 75vw;
+        border-width: 0.8vw;
+        margin-bottom: 4vw;
+    }
+
+    footer {
+        margin-top: 8vw;
+        padding: 4vw 0;
+    }
+
+    footer p {
+        font-size: 4vw;
+    }
+
+    #pepe {
+        font-size: 3vw;
+        margin-top: 2vw;
+    }
 }

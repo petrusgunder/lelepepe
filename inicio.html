@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="imagens/icon-aba.png">
+
+    <link rel="stylesheet" href="style.css">
+
+    <title>Album de mememorias</title>
+</head>
+<body>
+    <header>
+ 
+        <div class="top-header">
+
+            <img src="imagens/sonho-da-silva.png" alt="">
+
+            <h1>site para a namorada mais perfeita do mundo</h1>
+
+            <img src="imagens/sonho-da-silva.png" alt="">
+
+        </div>
+
+        <div class="down-header">
+
+            <ul>
+
+                <li id="primeiro"><a href="inicio.html">Inicio</a></li>
+
+                <li><a href="index.html">Album</a></li>
+
+                <li><a href="quemfez.html">Quem fez??</a></li>
+
+            </ul>
+
+        </div>
+
+    </header>
+
+    <div class="corpo">
+        
+        <div>
+
+            <button type="button" onclick="amor()">clique em mim</button>
+
+        </div>
+
+        <div id="a"></div>
+
+        <div id="b"></div>
+
+    <footer>
+
+        <p>
+            Eu te amo Leticia Duarte Silveira <br> 
+        </p>
+
+        <p id="pepe">
+            site do pepetrus: gunderiiiterceiro@gmail.com©
+        </p>
+
+    </footer>    
+
+</body>
+</html>
+
+<script>
+
+function amor() {
+    document.getElementById("a").innerHTML =
+    `<p>Eu te amo, Letícia Duarte Silveira.</p>
+
+    <div>
+        <button type="button" onclick="amor2()">Clique em mim novamente</button>
+    </div>`;
+}
+
+function amor2() {
+    document.getElementById("b").innerHTML =
+    `<p>
+        Fiz este site para demonstrar todo o meu amor por você.
+        Espero que goste, meu amor.
+    </p>
+
+    <p>
+        Eu te amo, Letícia.
+    </p>
+
+    <a href="index.html">Clique aqui</a>`;
+}
+</script>

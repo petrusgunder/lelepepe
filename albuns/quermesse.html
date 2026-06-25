@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="../imagens/icon-aba.png">
+
+    <link rel="stylesheet" href="../style.css">
+
+    <title>Quermesse</title>
+</head>
+<body>
+    <header>
+ 
+        <div class="top-header">
+
+            <img src="../imagens/sonho-da-silva.png" alt="">
+
+            <h1>site para a namorada mais perfeita do mundo</h1>
+
+            <img src="../imagens/sonho-da-silva.png" alt="">
+
+        </div>
+
+        <div class="down-header">
+
+            <ul>
+
+                <li id="primeiro"><a href="../inicio.html">Inicio</a></li>
+
+                <li><a href="../index.html">Album</a></li>
+
+                <li><a href="../quemfez.html">Quem fez??</a></li>
+
+            </ul>
+
+        </div>
+
+    </header>
+
+    <div class="corpo">
+        
+        <h1 id="h1sigma">Album de mememorias</h1>
+        
+        <div class="textofofo">
+            
+            <p>Foi aqui que começamos a nomarar, tava com medo de te chamar e voce me rejeitar, tava tentando descifrar se voce gostava de mim ou não, mas o que importa e qeu essa quermesse mudou minha vida, te amo meu AMOR <br> #amoaquermesse #amominhanamorada.</p>
+        
+            <p>minha foto favorita foi:</p>
+        
+            <img src="../imagens/quermesse6.jpg" alt="">
+
+            <p>Outras fotos:</p>
+
+        </div>
+
+
+        <div class="imagens">
+
+            <div class="imagem">
+                <img src="../imagens/quermesse1.jpg" alt="">
+            </div>
+
+            <div class="imagem">
+                <img src="../imagens/quermesse2.jpg" alt="">
+            </div>
+
+            <div class="imagem">
+                <img src="../imagens/quermesse3.jpg" alt="">
+            </div>
+
+            <div class="imagem">
+                <img src="../imagens/quermesse4.jpg" alt="">
+            </div>
+
+            <div class="imagem">
+                <img src="../imagens/quermesse5.jpg" alt="">
+            </div>
+
+            <div class="imagem">
+                <img src="../imagens/quermesse6.jpg" alt="">
+            </div>
+
+            <div class="imagem">
+                <img src="../imagens/quermesse7.jpg" alt="">
+            </div>
+
+            <div class="imagem">
+                <img src="../imagens/quermesse8.jpg" alt="">
+            </div>
+
+            <div class="imagem">
+                <img src="../imagens/quermesse9.jpg" alt="">
+            </div>
+
+            
+
+        </div>
+
+    </div>
+
+    <div id="modal" class="modal">
+        <span class="fechar">&times;</span>
+        <img id="imgGrande">
+    </div>
+    
+    <script>
+        const modal = document.getElementById("modal");
+        const imgGrande = document.getElementById("imgGrande");
+    
+        document.querySelectorAll(".imagem img").forEach(img => {
+            img.addEventListener("click", () => {
+                modal.style.display = "flex";
+                imgGrande.src = img.src;
+            });
+        });
+    
+        modal.addEventListener("click", () => {
+            modal.style.display = "none";
+        });
+    </script>
+
+    <footer>
+
+        <p>
+            Eu te amo Leticia Duarte Silveira <br> 
+        </p>
+
+        <p id="pepe">
+            site do pepetrus: gunderiiiterceiro@gmail.com©
+        </p>
+
+    </footer>    
+
+</body>
+</html>
