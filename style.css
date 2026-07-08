@@ -101,6 +101,20 @@ body{
     border-radius: 50px;
 }
 
+.corpo .imagem video {
+    height: 33vw;
+    width: 20vw;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+    display: block;
+}
+
+.corpo .imagem video:hover {
+    transform: scale(1.1);
+    border-radius: 50px;
+}
+
 .imagem {
     position: relative;
     overflow: hidden;
@@ -303,6 +317,13 @@ footer p{
     transition: 0.3s;
 }
 
+.gathonix img{
+    height: 17vw;
+    position: fixed;
+    top: 33vw;
+    left: 86vw;
+}
+
 #b a:hover{
     transform: scale(1.05);
 }
@@ -489,5 +510,22 @@ footer p{
     #pepe {
         font-size: 3vw;
         margin-top: 2vw;
+    }
+
+    .corpo .imagem img,
+    .corpo .imagem video {
+        height: 55vw;
+        width: 40vw;
+    }
+
+    .corpo .imagem video:hover {
+        transform: none;
+        border-radius: 20px;
+    }
+
+    .gathonix img{
+        height: 50vw;
+        top: 170vw;
+        left: 65vw;
     }
 }
